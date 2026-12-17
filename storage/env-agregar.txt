@@ -1,0 +1,20 @@
+# ==== Pega esto en tu archivo .env (reemplaza las líneas DB_ que ya existan) ====
+# Los valores entre < > los copias de Supabase > botón "Connect" > "Session pooler".
+# NUNCA compartas este archivo ni lo pegues en el chat.
+
+APP_NAME="La Comadre"
+APP_LOCALE=es
+
+DB_CONNECTION=pgsql
+DB_HOST=<host del Session pooler, ej. aws-1-xx-xxxx-x.pooler.supabase.com>
+DB_PORT=5432
+DB_DATABASE=postgres
+DB_USERNAME=<postgres.TU_REFERENCIA_DE_PROYECTO>
+DB_PASSWORD=<la contraseña de tu base de datos en Supabase>
+DB_SSLMODE=require
+
+# Cuentas iniciales del sistema (elige tus propias contraseñas)
+ADMIN_USUARIO=admin
+ADMIN_PASSWORD=<elige una contraseña para el administrador>
+CAJERO_USUARIO=cajero
+CAJERO_PASSWORD=<elige una contraseña para el cajero>
